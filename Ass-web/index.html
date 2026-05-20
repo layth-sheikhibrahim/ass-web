@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html>
+<style>
+  body{
+    margin: 0;
+  }
+
+  nav {
+    background:black;
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+
+  p{
+    margin: 10px;
+  }
+
+  ul {
+    display: flex;
+    gap: 25px;
+    margin: 5px;
+  }
+
+  a {
+    color: white;
+  }
+
+  h1 {
+    text-align: center;
+  }
+
+  .photos {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+    margin: 20px;
+  }
+
+  .box {
+    background: white;
+    border: 1px solid #ccc;
+    padding: 15px;
+    text-align: center;
+  }
+
+  .box img {
+    max-width: 100%;
+    height: auto;
+  }
+
+  .first {
+    grid-column: span 2;
+    background: white;
+    border: 1px solid #ccc;
+    padding: 15px;
+    text-align: center;
+  }
+
+  @media (max-width: 768px) {
+    .photos {
+      grid-template-columns: repeat(2, 1fr);
+    }
+  }
+
+  @media (max-width: 480px) {
+
+    nav {
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    ul {
+      flex-direction: column;
+      text-align: center;
+    }
+
+    .photos {
+      grid-template-columns: 1fr;
+    }
+
+    .first {
+      grid-column: span 1;
+    }
+
+    .box img {
+      max-width: 100%;
+      height: auto;
+    }
+
+  }
+
+</style>
+<body>
+
+  <nav>
+  <div>
+    <img src="photo car.png" alt="keshma logo" width="100">
+  </div>
+
+    <ul>
+      <li><a href="#">Home</a></li>
+      <li><a href="#">Cars</a></li>
+      <li><a href="#">Brand</a></li>
+      <li><a href="#">Contact us</a></li>
+    </ul>
+
+  </nav>
+
+  <div class="container">
+
+    <h1>Keshma Cars</h1>
+
+    <div class="photos">
+ <div class="first">
+        <img src="https://i.ytimg.com/vi/N19_oENZpo4/hq720.jpg?sqp=-oaymwEhCK4FEIIDSFryq4qpAxMIARUAAAAAGAElAADIQj0AgKJD&rs=AOn4CLC2Ghtet1XnABX9TvwUs365ZAIZmw" >
+        <h3>BMW M4</h3>
+        <p>Luxury sports car with powerful performance</p>
+      </div>
+
+      <div class="box"> 
+        <img src="https://www.vwpress.co.uk/assets/images/thumbnail/31055-DB2021AU00471.jpg" >
+        <h3>Polo GTI</h3>
+        <p>Modern design with incredible speed</p>
+      </div>
+
+      <div class="box">
+        <img src="https://hips.hearstapps.com/amv-prod-cad-assets.s3.amazonaws.com/vdat/submodels/kia_forte-koup_kia-forte-koup_2012-1642780055765.jpg?fill=18:11&resize=640:*">
+        <h3>Kia Forte SX</h3>
+        <p>Elegant style and premium comfort</p>
+      </div>
+
+      <div class="box">
+        <img src="https://www.team-bhp.com/sites/default/files/pictures2022/DSC_0039.JPG" >
+        <h3> Golf GTI Mk8</h3>
+        <p>modern sports car that combines strong performance</p>
+      </div>
+
+      <div class="box">
+        <img src="https://www.arabsauto.com/wp-content/uploads/2018/08/Volkswagen-T-Roc-UK-2018-ArabsAuto-1.jpg" >
+        <h3>Volkswagen t-roc</h3>
+        <p>stylish design with practical everyday usability</p>
+      </div>
+
+      <div class="box">
+        <img src="https://d1esl34bhh6pms.cloudfront.net/cars/used/images/original/036603a5-efd0-4b32-8746-dbb51d5568c5" >
+        <h3> hyundai santa Fe</h3>
+        <p>delivers exceptional comfort, powerful performance</p>
+      </div>
+
+
+    </div>
+  </div>
+
+</body>
+</html>
